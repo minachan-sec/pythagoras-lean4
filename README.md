@@ -6,6 +6,8 @@ proof, of Lean itself, and of where Lean is used in the real world.
 
 Everything is in one file, `Pythagoras.lean`.
 
+Public repository: https://github.com/minachan-sec/pythagoras-lean4
+
 ## How to check the proof
 
 You need Lean 4, version v4.15.0 (installed with elan, from
